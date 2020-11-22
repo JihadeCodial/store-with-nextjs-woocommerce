@@ -1,22 +1,50 @@
 import styled from 'styled-components'
 
 export const InfoContainer = styled.div`
-  background: ${({ theme }) => theme.lightWhiteBg};
-  margin-top: 50px;
+  //background: ${({ theme }) => theme.lightMediumBg};
+  padding-top: 10rem;
+
   @media screen and (max-width: 992px) {
-    padding-top: 100px;
+    padding-top: 6rem;
+  }
+
+  /* background-image: radial-gradient(rgba(0, 0, 0, 1) 0%, rgba(255, 255, 255, 0.3) 100%),
+    url('./para_bg_2.jpg'); */
+`
+
+export const RedLine = styled.div`
+  height: 5px;
+  width: 100%;
+  &::after {
+    content: '';
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(255, 36, 88, 0.9) 50%,
+      rgba(0, 0, 0, 0) 100%
+    );
+    display: block;
+    margin-top: 5rem;
+  }
+
+  @media screen and (max-width: 992px) {
+    display: none;
   }
 `
 
 export const InfoWrapper = styled.div`
   display: grid;
   position: relative;
+  align-items: center;
   z-index: 1;
   width: 100%;
-  min-height: 100vh;
-  max-width: 1200px;
+  min-height: 50vh;
+  max-width: 75em;
   margin-right: auto;
   margin-left: auto;
+
   //border: 1px solid #000;
 
   border-radius: 15px;
@@ -31,6 +59,7 @@ export const InfoWrapper = styled.div`
 export const InfoRow = styled.div<{ imgStart: boolean }>`
   display: grid;
   grid-auto-columns: minmax(auto, 1fr);
+
   align-items: center;
   grid-gap: 30px;
   grid-template-areas: ${({ imgStart }) => (imgStart ? `'col2 col1'` : `'col1 col2'`)};
@@ -91,20 +120,18 @@ export const TopLine = styled.p`
 
 export const Heading = styled.h1`
   margin-bottom: 24px;
-  font-size: 48px;
+  font-size: clamp(1.5rem, 5vw + 1rem, 3.5rem);
   letter-spacing: 1px;
   line-height: 1.1;
   font-weight: 600;
   color: ${({ theme }) => theme.primaryBlack};
-  @media screen and (max-width: 480px) {
-    font-size: 32px;
-  }
 `
 
 export const Subtitle = styled.p`
   max-width: 440px;
   margin-bottom: 15px;
   font-size: 18px;
+  line-height: 1.7;
   line-height: 24px;
   color: ${({ theme }) => theme.primaryBlack};
 `
@@ -127,7 +154,7 @@ export const Img = styled.img`
   margin: 0 0 10px 0;
   padding-right: 0;
   //border-radius: 15px;
-  box-shadow: 0 0 20px #ccc;
+  box-shadow: 0 0 5px #000;
 
   //border: 0.5px solid ${({ theme }) => theme.primaryRed}
 `
