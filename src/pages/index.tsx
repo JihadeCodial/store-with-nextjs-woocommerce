@@ -1,4 +1,3 @@
-import { NextPage } from 'next'
 import CustomHead from '../components/CustomHead'
 
 interface IndexPageProps {}
