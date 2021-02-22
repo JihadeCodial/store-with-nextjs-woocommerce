@@ -8,18 +8,12 @@ const ContactPage: NextPage<ContactPageProps> = () => {
   return (
     <>
       <CustomHead
-        title="Unofficial starter | Next.Js"
+        title="About | Next.Js"
         description="A starter for Next.Js with Styled-components and TS"
       />
-      <>
-        <CustomHead
-          title="About | Next.Js"
-          description="A starter for Next.Js with Styled-components and TS"
-        />
-        <BasicContainer>
-          <SectionTitle>Contact me!</SectionTitle>
-        </BasicContainer>
-      </>
+      <BasicContainer>
+        <SectionTitle>Contact me!</SectionTitle>
+      </BasicContainer>
     </>
   )
 }
